@@ -1,0 +1,154 @@
+/* Configuración general y tipografía moderna */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Fondo de la página en un gris azulado muy suave */
+body {
+    background-color: wheat;
+    color: #1e293b;
+    padding: 40px 20px;
+}
+
+/* Título principal con un azul oscuro profundo */
+h1 {
+    text-align: center;
+    color: #0f172a;
+    font-size: 32px;
+    margin-bottom: 40px;
+    font-weight: 800;
+}
+
+/* Contenedor de las materias en cuadrícula limpia */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Cuadro de cada materia (Tarjeta blanca con bordes definidos y sombra sutil) */
+.materia-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Título de la materia */
+.materia-card h2 {
+    color: #1e3a8a; /* Azul académico */
+    font-size: 20px;
+    font-weight: 700;
+    border-bottom: 2px solid #eff6ff;
+    padding-bottom: 8px;
+}
+
+/* Ocultar el input nativo de archivos */
+.file-input {
+    display: none;
+}
+
+/* Botón "Subir" (Azul vibrante) */
+.btn-subir {
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    display: block;
+}
+
+.btn-subir:hover {
+    background-color: #1d4ed8; /* Azul un poco más oscuro al pasar el cursor */
+}
+
+/* Botón "Ver" (Verde esmeralda) */
+.btn-ver {
+    background-color: #10b981;
+    color: #ffffff;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    width: 100%;
+    cursor: pointer;
+}
+
+.btn-ver:hover:not(:disabled) {
+    background-color: #047857; /* Verde más oscuro al pasar el cursor */
+}
+
+/* Estado cuando el botón "Ver" está desactivado (Gris claro sin color) */
+.btn-ver:disabled {
+    background-color: #e2e8f0;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+/* Bloque para el texto del archivo seleccionado */
+.file-name {
+    font-size: 13px;
+    color: #64748b;
+    background-color: #f8fafc;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px dashed #cbd5e1;
+    text-align: center;
+    word-break: break-all;
+}
+
+/* Lista de archivos de una materia */
+.lista-archivos {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.lista-archivos.visible {
+    display: flex;
+}
+
+.archivo-item {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 13px;
+    color: #1e293b;
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    word-break: break-all;
+}
+
+.archivo-item:hover {
+    background-color: #eff6ff;
+    border-color: #93c5fd;
+}
+
+.fecha-archivo {
+    font-size: 11px;
+    color: #94a3b8;
+    margin-left: 8px;
+    white-space: nowrap;
+}
+
+.cargando {
+    font-size: 13px;
+    color: #64748b;
+    text-align: center;
+}
